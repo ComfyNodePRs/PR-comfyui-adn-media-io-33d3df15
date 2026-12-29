@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-adn-media-io"
+description = "Image, Audio and Video loader/saver custom nodes for ComfyUI with metadata and geotagging support"
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = [] # e.g., ["numpy", "opencv-python", "soundfile", "av"] if you use external libraries
+
+[project.urls]
+Repository = "https://github.com/adnovea/comfyui-adn-media-io"
+Documentation = "https://github.com/adnovea/comfyui-adn-media-io"
+
+[tool.comfy]
+PublisherId = "adnovea"
+DisplayName = "ComfyUI-ADN-Media-IO"
+Icon = "https://avatars.githubusercontent.com/u/44359861?v=4" # Optional URL to your node pack icon (PNG/SVG, max 800x400px)
